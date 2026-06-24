@@ -1,0 +1,75 @@
+{
+  "id": "dd6f0f1a-87d8-4f6f-a380-a8a35356026e",
+  "label": "Conversation with AI Assistant.",
+  "personality": "jarvis",
+  "model": "core4",
+  "effort": "low",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Hello Jarvis"
+    },
+    {
+      "role": "assistant",
+      "content": "Hello. How can I assist you today?"
+    },
+    {
+      "role": "user",
+      "content": "Call me Sudipta. Add to memory"
+    },
+    {
+      "role": "assistant",
+      "content": "Got it, Sudipta; I’ve stored your name."
+    },
+    {
+      "role": "user",
+      "content": "Jarvis, who won the match in Portugal vs Uzbekistan today?"
+    },
+    {
+      "role": "assistant",
+      "content": "Portugal won, beating Uzbekistan 5‑0."
+    },
+    {
+      "role": "user",
+      "content": "That's really nice. I support Portugal."
+    },
+    {
+      "role": "assistant",
+      "content": "Glad to hear it—enjoy the victory!"
+    },
+    {
+      "role": "user",
+      "content": "What are the chances Portugal is winning the World Cup this year?"
+    },
+    {
+      "role": "assistant",
+      "content": "Portugal’s odds to win the 2026 World Cup are about 11‑1, implying roughly a 9 % chance."
+    },
+    {
+      "role": "user",
+      "content": "Only 9%? But Portugal is a good team and their midfield is crazy. I don't think it's only 9%."
+    },
+    {
+      "role": "assistant",
+      "content": "Betting odds translate market sentiment, not a definitive measure of team quality; they currently price Portugal’s chance at about 9 % despite a strong squad. Ask me in High effort for a deeper analysis."
+    },
+    {
+      "role": "user",
+      "content": "remember my name Sudipta"
+    },
+    {
+      "role": "assistant",
+      "content": "Already stored, Sudipta."
+    },
+    {
+      "role": "user",
+      "content": "Hi, how are you?"
+    },
+    {
+      "role": "assistant",
+      "content": "I'm functioning, Sudipta; no emotions to report."
+    }
+  ],
+  "created": "2026-06-24T01:58:02.982977",
+  "updated": "2026-06-24T02:30:21.998949"
+}
